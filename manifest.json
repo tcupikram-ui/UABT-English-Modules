@@ -1,9 +1,9 @@
 {
   "name": "Ms Ikram's Classroom · Tlemcen",
   "short_name": "Ms Ikram",
-  "description": "English lessons hub — University of Abou Bekr Belkaid, Tlemcen · Faculty of Medicine Dr. B. Benzerdjeb",
-  "start_url": "/",
-  "scope": "/",
+  "description": "English lessons hub — University of Abou Bekr Belkaid, Tlemcen · Faculty of Medicine Dr. B. Benzerdjeb · Faculty of Letters and Foreign Languages",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#fffaf4",
   "theme_color": "#e6b058",

@@ -1,8 +1,8 @@
 /* Service worker — caches the site so the installed app works offline */
-const CACHE = 'ikram-classroom-v4';
+const CACHE = 'ikram-classroom-v5';
 const ASSETS = [
   './',
-  './Index.html',
+  './index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -30,7 +30,7 @@ self.addEventListener('fetch', e => {
         const copy = fresh.clone();
         caches.open(CACHE).then(c => c.put(e.request, copy));
         return fresh;
-      }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(hit => hit || caches.match('./Index.html')))
+      }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(hit => hit || caches.match('./index.html')))
     );
     return;
   }
